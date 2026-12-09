@@ -51,7 +51,6 @@ coverage/
 
 # Environment
 .env
-.env.*
 
 # VS Code
 .vscode/
